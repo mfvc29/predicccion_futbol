@@ -10,7 +10,7 @@
   "temporada": 2026,
   "inicio": "2026-08-16",
   "fin": "2027-05-30",
-  "jornada": 14,
+  "jornada": 23,
   "emblema": "https://crests.football-data.org/laliga.png"
  },
  "SA": {
@@ -38,7 +38,7 @@
   "temporada": 2026,
   "inicio": "2026-01-28",
   "fin": "2026-12-02",
-  "jornada": 37,
+  "jornada": 38,
   "emblema": "https://crests.football-data.org/bsa.png"
  }
 }
